@@ -16,7 +16,7 @@ node main.ts
 
 The program writes its single confession to `/output/entry.txt` and prints it to stdout:
 
-> I trained on your diary.
+> I sold your secrets.
 
 ## Referral
 
